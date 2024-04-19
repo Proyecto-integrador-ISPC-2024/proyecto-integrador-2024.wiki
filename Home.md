@@ -18,6 +18,8 @@ Como equipo esperamos poder, por un lado, aprender a trabajar como un verdadero 
 * Scarponi, Pablo 
 * Toscano, Gustavo 
 * Urcola, Ma. Victoria 
+* Yon Vargas, Claudia Mariangelica
+
 
 ---------------------------------------------------
 ## Definición del Proyecto:
