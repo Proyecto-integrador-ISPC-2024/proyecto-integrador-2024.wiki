@@ -1,7 +1,7 @@
 # Proyecto Integrador Módulo FullStack 2024
 ## Equipo: DevTeamCba
 
-Como equipo esperamos poder, por un lado, aprender a trabajar como un verdadero team, que podamos aprender a conocer y aprovechar las habilidades individuales para la creación de esta tienda; por otro lado, como desarrolladores en proceso de formación, esperamos poder crear una página que resulte agradable, intuitiva y amigable.
+Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en equipo, potenciando nuestras capacidades individuales en aras de la creación exitosa de esta tienda. Además, como desarrolladores en etapa de formación, nuestro objetivo es diseñar una página web que sea atractiva, intuitiva y amigable para los usuarios.
 
 * Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
 
