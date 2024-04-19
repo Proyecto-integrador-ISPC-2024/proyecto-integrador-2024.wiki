@@ -41,37 +41,7 @@ link: https://docs.google.com/spreadsheets/d/17TsC8WTqlFkp2vym2AGtjg2AcYJhBMD8/e
 
    ### Spring Backlog:
 
-- ***Nuestras expectativas del proyecto:*** el aprendizaje, el desarrollo de habilidades nuevas , la puesta en práctica de las que ya tenemos, y también la satisfacción del cliente.
 
-- ***Definimos la visión de la tienda:***  
-   - ***¿Qué problemas resolverá la tienda?:*** la tienda resolverá la necesidad de los fanáticos de fútbol de encontrar y comprar fácilmente remeras retro de campeones mundiales de la FIFA.
-   - ***¿Cuál es el valor principal para los clientes:*** La tienda ofrecerá a los clientes la oportunidad de revivir la historia del fútbol mediante productos auténticos y de alta calidad.
-
-* Planteamos algunas funcionalidades, características y requisitos para la tienda en línea:
-
-- **Navegación del sitio:**
-   - Menú de navegación claro y fácil de usar.
-   - Búsqueda por país, año, equipo.
-
-- **Selección de los productos:**
-   - Mostrar imágenes de alta calidad de las remeras.
-   - Filtros de búsqueda avanzados.
-
-- **Proceso de compra:**
-   - Carrito de compras.
-   - Pasos sencillos para realizar una compra.
-
-- **Medios de pago y envío:**
-   - Diversas opciones de pago (tarjetas, PayPal, etc.).
-   - Opciones de envío rápido y estándar.
-
-- **Gestión de cuentas de usuarios:**
-   - Registro de usuario y autenticación.
-   - Perfil de usuario personalizado.
-
-- **Administración de inventario:**
-   - Seguimiento en tiempo real del stock de remeras.
-   - Notificaciones de inventario bajo.
 ---------------------------------------------------
 ## Registro de scrum dailies: 
 
