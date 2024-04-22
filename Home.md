@@ -69,7 +69,7 @@ link: https://docs.google.com/spreadsheets/d/17TsC8WTqlFkp2vym2AGtjg2AcYJhBMD8/e
 
 
 ### Se deja adjunto el documento correspondiente a los requisitos de las especificaciones de software IEEE830 en el siguiente enlace: 
-https://docs.google.com/document/d/1qOGPdR1lkDdjTC4T0TRgbAB3PQkhhONE/edit?usp=sharing&ouid=113619879914400074562&rtpof=true&sd=true
+https://docs.google.com/document/d/1xLDvztmsZjSr19plmzNaSwJiMFYRF1UUlhmV40QG3xk/edit?usp=sharing
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
