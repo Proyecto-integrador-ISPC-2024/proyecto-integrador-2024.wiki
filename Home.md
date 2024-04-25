@@ -29,7 +29,7 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 ---------------------------------------------------
 ###  Historias de Usuarios: 
 * Se dejan documentadas en el siguiente 
-link: https://docs.google.com/spreadsheets/d/17TsC8WTqlFkp2vym2AGtjg2AcYJhBMD8/edit#gid=1746160461
+https://docs.google.com/spreadsheets/d/1rU1WkatXiH2GkirBUOR5bF6lq_hE17-K/edit#gid=1746160461
 
 ---------------------------------------------------
 ### Descripción de casos de uso: 
