@@ -44,22 +44,20 @@ link: https://docs.google.com/spreadsheets/d/17TsC8WTqlFkp2vym2AGtjg2AcYJhBMD8/e
 
 ---------------------------------------------------
 ## Registro de scrum dailies: 
-
+Duración estimada de las dailies: 20-45 minutos
 ************************************
 
 ### Daily Scrum _19/4/2024_
 - Nos reunimos vía discord para comentar en el grupo de desarrollo la asignación de tareas, continuidad de proyectos e integrar nuevos integrantes al equipo de desarrolladores.
 
 ---------------------------------------------------
-### Daily Scrum _//2024_
--
-
+### Daily Scrum _20/4/2024_
+- Se reúnen via discord Jesica, Gustavo y Claudia para introducir a las nuevas integrantes al backend, redefinir objetivos e introducirse al desarrollo de la capa backend.
+---------------------------------------------------
+### Daily Scrum _22/4/2024_
+- Nos reunimos todos via discord para informar actualización de documentación, revisar distribución de tareas, completar informe ieee-830, actualizar historias de usuarios.
 ---------------------------------------------------
 ### Daily Scrum _//2024_
--
-
----------------------------------------------------
-### Daily Scrum _ //2024_
 - 
 
 ---------------------------------------------------
