@@ -25,6 +25,9 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 ## Definición del Proyecto:
 * **Descripción del Proyecto:** Nuestro proyecto es una Tienda de __Remeras Retro__ de los países que han salido campeones en los distintos mundiales de fútbol desde sus comienzos hasta el último que se jugó. 
 * **Nombre del Proyecto:** Tienda de Campeones - Venta de Remeras Retro de Campeones Mundialistas FIFA
+-------------------------------------------------------
+## Tienda de campeones: Registro de reuniones: 
+https://www.canva.com/design/DAGDVJq3uFM/761G-h_2dl-gnXjhEyNMdg/edit?utm_content=DAGDVJq3uFM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ---------------------------------------------------
 ###  Historias de Usuarios: 
@@ -47,18 +50,18 @@ https://docs.google.com/spreadsheets/d/1rU1WkatXiH2GkirBUOR5bF6lq_hE17-K/edit#gi
 Duración estimada de las dailies: 20-45 minutos
 ************************************
 
-### Daily Scrum _19/4/2024_
+### Daily Scrum _19/04/2024_
 - Nos reunimos vía discord para comentar en el grupo de desarrollo la asignación de tareas, continuidad de proyectos e integrar nuevos integrantes al equipo de desarrolladores.
 
 ---------------------------------------------------
-### Daily Scrum _20/4/2024_
+### Daily Scrum _20/04/2024_
 - Se reúnen via discord Jesica, Gustavo y Claudia para introducir a las nuevas integrantes al backend, redefinir objetivos e introducirse al desarrollo de la capa backend.
 ---------------------------------------------------
-### Daily Scrum _22/4/2024_
+### Daily Scrum _22/04/2024_
 - Nos reunimos todos via discord para informar actualización de documentación, revisar distribución de tareas, completar informe ieee-830, actualizar historias de usuarios.
 ---------------------------------------------------
-### Daily Scrum _//2024_
-- 
+### Daily Scrum _25/04/2024_
+- Nos reunimos vía Discord Cristian, Gustavo, Claudia, Jesica, Victoria y Denisse, para informar sobre los avances en el registro de una bitácora de registro y en los documentos requeridos para el sprint 0.
 
 ---------------------------------------------------
 ### Daily Scrum _//2024_
