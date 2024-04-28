@@ -43,8 +43,8 @@ https://docs.google.com/spreadsheets/d/1rU1WkatXiH2GkirBUOR5bF6lq_hE17-K/edit#gi
 ## Scrum Planning:
 
    ### Spring Backlog:
-*Expectativas del sprint: Reunir el equipo completo, retomar “Tienda de Campeones” y documentar el proceso según lo pedido en Sprint 0 del aula virtual.
-*Configuración de Github
+Expectativas del sprint: Reunir el equipo completo, retomar “Tienda de Campeones” y documentar el proceso según lo pedido en Sprint 0 del aula virtual.
+* Configuración de Github
 * Definir continuidad de proyecto “Tienda de Campeones”
 * Completar documentación
 * Plantear historias de usuario
