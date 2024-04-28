@@ -71,8 +71,8 @@ Duración estimada de las dailies: 20-45 minutos
 - Nos reunimos vía Discord Cristian, Gustavo, Claudia, Jesica, Victoria y Denisse, para informar sobre los avances en el registro de una bitácora de registro y en los documentos requeridos para el sprint 0.
 
 ---------------------------------------------------
-### Daily Scrum _//2024_
--
+### Daily Scrum _26/04/2024_
+- Cristian, Gustavo, Claudia, Jesica, Victoria, Julieta, Lautaro Nieto y Denisse se reúnen a través de Discord para informar sobre los avances en el registro de una bitácora de registro, informar actualización del documento ieee-830 y para integrar a una nueva desarrolladora (Julieta).
 ---------------------------------------------------
 
 
