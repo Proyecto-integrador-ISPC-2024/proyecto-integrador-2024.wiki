@@ -12,13 +12,14 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 
 ### El Dev. Team está integrado por  : 
 * Álvarez, Jesica 
+* Negrete, Julieta de los Ángeles - nueva integrante
 * Nieto, Lautaro
 * Pena, Lautaro
 * Sabeff, Denisse
 * Scarponi, Pablo 
 * Toscano, Gustavo 
 * Urcola, Ma. Victoria 
-* Yon Vargas, Claudia Mariangelica
+* Yon Vargas, Claudia Mariangélica
 
 
 ---------------------------------------------------
@@ -51,7 +52,6 @@ Expectativas del sprint: Reunir el equipo completo, retomar “Tienda de Campeon
 * Plantear tareas y responsabilidades
 
 
-
 ---------------------------------------------------
 ## Registro de scrum dailies: 
 Duración estimada de las dailies: 20-45 minutos
@@ -63,9 +63,11 @@ Duración estimada de las dailies: 20-45 minutos
 ---------------------------------------------------
 ### Daily Scrum _20/04/2024_
 - Se reúnen via discord Jesica, Gustavo y Claudia para introducir a las nuevas integrantes al backend, redefinir objetivos e introducirse al desarrollo de la capa backend.
+
 ---------------------------------------------------
 ### Daily Scrum _22/04/2024_
 - Nos reunimos todos via discord para informar actualización de documentación, revisar distribución de tareas, completar informe ieee-830, actualizar historias de usuarios.
+
 ---------------------------------------------------
 ### Daily Scrum _25/04/2024_
 - Nos reunimos vía Discord Cristian, Gustavo, Claudia, Jesica, Victoria y Denisse, para informar sobre los avances en el registro de una bitácora de registro y en los documentos requeridos para el sprint 0.
@@ -73,8 +75,20 @@ Duración estimada de las dailies: 20-45 minutos
 ---------------------------------------------------
 ### Daily Scrum _26/04/2024_
 - Cristian, Gustavo, Claudia, Jesica, Victoria, Julieta, Lautaro Nieto y Denisse se reúnen a través de Discord para informar sobre los avances en el registro de una bitácora de registro, informar actualización del documento ieee-830 y para integrar a una nueva desarrolladora (Julieta).
----------------------------------------------------
 
+---------------------------------------------------
+### Daily Scrum _2/5/2024_
+- Se reúnen vía Discord Cristian, Victoria, Jesica, Claudia y Denisse para darle una perspectiva de componentes al diseño de nuestra página web en la capa del frontend.
+
+---------------------------------------------------
+### Daily Scrum _6/5/2024_
+- Gustavo, Cristian, Victoria, Pablo y Denisse se reúnen vía Discord, para informar cambios en la base de datos y repasar la estructura de componentes a la página web.
+
+--------------------------------------------------- 
+### Daily Scrum _7/5/2024_
+- Se reúnen via Discord Victoria, Claudia, Jesica, Cristian, Julieta y Denisse. Durante la reunión, asignamos tareas y finalizamos la estructura de carpetas para nuestros componentes. Issues creadas y asignadas
+
+---------------------------------------------------
 
 ### Se deja adjunto el documento correspondiente a los requisitos de las especificaciones de software IEEE830 en el siguiente enlace: 
 https://docs.google.com/document/d/1xLDvztmsZjSr19plmzNaSwJiMFYRF1UUlhmV40QG3xk/edit?usp=sharing
