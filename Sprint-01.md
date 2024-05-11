@@ -1,5 +1,8 @@
 # Sprint 01
 
+## Notificaciones:
+- Lamentablemente, debido a circunstancias personales, el miembro del equipo Lautaro Nieto no podrá continuar participando en el proyecto por el momento. Dado este cambio en la composición del equipo, hemos reorganizado las responsabilidades y tareas asignadas para garantizar la continuidad del proyecto. 
+
 ## Registro de scrum dailies: 
 Duración estimada de las dailies: 20-45 minutos
 ************************************
@@ -9,12 +12,25 @@ Duración estimada de las dailies: 20-45 minutos
 
 ---------------------------------------------------
 ### Daily Scrum _6/5/2024_
-- Gustavo, Cristian, Victoria, Pablo y Denisse se reúnen vía Discord, para informar cambios en la base de datos y repasar la estructura de componentes a la página web.
+- Gustavo, Cristian, Victoria, Pablo y Denisse se reúnen vía Discord, para informar actualizaciones en la base de datos y repasar la estructura de componentes a la página web.
 
 --------------------------------------------------- 
 ### Daily Scrum _7/5/2024_
+- Se reúnen vía Discord Victoria, Claudia, Jesica, Cristian, Julieta y Denisse. Durante la reunión, asignamos tareas y finalizamos la estructura de carpetas para nuestros componentes. Issues creadas y asignadas
 
+--------------------------------------------------- 
+### Daily Scrum _9/5/2024_
+- Se reúnen por Discord Cristian, Lautaro P. y Julieta para repasar estilos generales del proyecto, y actualizar cambios en la estructura de carpetas en el repositorio.
 
+---------------------------------------------------
+### Daily Scrum _10/5/2024_
+- Se reúnen vía Discord Gustavo, Claudia, Jesica, Lautaro Pena, Victoria, Cristian y Denisse para actualizar progresos con los diagramas (casos de uso, diagrama de clase, deer y der). Se revisan correcciones del sprint anterior para el sprint actual. Actualización del diseño y progreso del dashboard.
+
+---------------------------------------------------
+### Daily Scrum _11/5/2024_
+- Se reunen en Discord Lautaro Pena, Julieta, Cristian y Denisse para informar progreso en el header, estilos globales y correcciones en las historias de usuarios.
+
+---------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 [![Logo del Equipo](https://github.com/Proyecto-Desarrollo-web-ISPC/Proyecto-Integrador-Modulo-FullStack_2023/blob/main/logoequipo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
