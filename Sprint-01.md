@@ -34,6 +34,10 @@ Duración estimada de las dailies: 20-45 minutos
 ### Daily Scrum _12/5/2024_
 - Jesica, Victoria, Lautaro Pena y Cristian se reunieron vía Discord para solucionar conflictos del repositorio, actualizar historias de usuario y corregir sprint backlog de la planilla.
 
+---------------------------------------------------
+### Daily Scrum _13/5/2024_
+- Victoria, Cristian, Julieta, Lautaro Pena y Denisse se reúnen via discord para actualizar documentación, diseño responsive y estilos para la barra de navegación superior. Actualizamos progresos para la entrega del sprint 1.
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 [![Logo del Equipo](https://github.com/Proyecto-Desarrollo-web-ISPC/Proyecto-Integrador-Modulo-FullStack_2023/blob/main/logoequipo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
