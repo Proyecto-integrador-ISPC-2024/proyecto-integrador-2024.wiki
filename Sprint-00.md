@@ -13,13 +13,16 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 ### El Dev. Team está integrado por  : 
 * Álvarez, Jesica 
 * Negrete, Julieta de los Ángeles - nueva integrante
-* Nieto, Lautaro
 * Pena, Lautaro
 * Sabeff, Denisse
 * Scarponi, Pablo 
 * Toscano, Gustavo 
 * Urcola, Ma. Victoria 
 * Yon Vargas, Claudia Mariangélica
+
+
+Ex-integrantes: 
+* Nieto, Lautaro
 
 
 ---------------------------------------------------
