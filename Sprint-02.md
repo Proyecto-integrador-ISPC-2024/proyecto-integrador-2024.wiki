@@ -7,9 +7,12 @@
 Duración estimada de las dailies: 20-45 minutos
 ************************************
 ---------------------------------------------------
-### Daily Scrum _20/5/2024_
-- Se reúnen vía Discord 
+### Daily Scrum _17/05/2024_
+- Se reúne todo el equipo vía Discord para comenzar el planning del sprint y evaluar rúbricas planteadas.
 
+---------------------------------------------------
+### Daily Scrum _20/05/2024_
+- Se reúne todo el equipo vía Discord para continuar el planning del sprint, repartir tareas y para actualizar documento ieee-830 y planillas de historias de usuario.
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
