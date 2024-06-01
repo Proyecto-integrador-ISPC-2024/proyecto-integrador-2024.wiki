@@ -14,6 +14,30 @@ Duración estimada de las dailies: 20-45 minutos
 ### Daily Scrum _20/05/2024_
 - Se reúne todo el equipo vía Discord para continuar el planning del sprint, repartir tareas y para actualizar documento ieee-830 y planillas de historias de usuario.
 
+---------------------------------------------------
+### Daily Scrum _21/05/2024_
+- Se reúne todo el equipo para revisar tareas y revisamos las correcciones a realizar en el código y diagramas.
+
+---------------------------------------------------
+### Daily Scrum _24/05/2024_
+- Se reúnen Victoria, Cristian, Gustavo y Denisse para actualizar las tareas en progreso del sprint anterior. Revisión de actualizaciones en la base de datos.
+
+---------------------------------------------------
+### Daily Scrum _25/05/2024_
+- Se reúnen Victoria, Cristian y Denisse para la creación de Apis de prueba para trabajar la capa frontend.
+
+---------------------------------------------------
+### Daily Scrum _26/05/2024_
+- Se reúnen via Discord Cristian y Denisse para definir y crear Issues.
+
+---------------------------------------------------
+### Daily Scrum _29/05/2024_
+- Participaron de la reunión vía Discord Gustavo, Claudia, Jesica, Lautaro, Cristian, Victoria y Denisse. cada uno informó su progreso con sus tareas y pudimos despejar dudas sobre la lógica del proyecto en cuanto a productos, carrito, pasarela de pago y autenticación del usuario. Actualización de la documentación necesaria para el sprint. 
+
+---------------------------------------------------
+### Daily Scrum _31/05/2024_
+- Se reúnen vía Discord Cristian, Gustavo, Jesica, Julieta, Claudia, Pablo, Lautaro y Denisse para informar avances en sección de registro, autenticación, pedidos y productos.
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
