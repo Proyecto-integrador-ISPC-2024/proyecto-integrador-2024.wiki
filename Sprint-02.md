@@ -1,3 +1,4 @@
+# Sprint 02
 
 ## Notificaciones:
 - Lamentablemente, debido a circunstancias personales, el miembro del equipo Lautaro Nieto no podrá continuar participando en el proyecto por el momento. Dado este cambio en la composición del equipo, hemos reorganizado las responsabilidades y tareas asignadas para garantizar la continuidad del proyecto. 
