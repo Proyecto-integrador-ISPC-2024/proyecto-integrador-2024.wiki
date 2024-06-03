@@ -38,6 +38,10 @@ Duración estimada de las dailies: 20-45 minutos
 ### Daily Scrum _31/05/2024_
 - Se reúnen vía Discord Cristian, Gustavo, Jesica, Julieta, Claudia, Pablo, Lautaro y Denisse para informar avances en sección de registro, autenticación, pedidos y productos.
 
+---------------------------------------------------
+### Daily Scrum _1/6/2024_: 
+- Se reúnen Pablo, Lautaro y Cristian para actualizar avances en la sección de dashboard.
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
