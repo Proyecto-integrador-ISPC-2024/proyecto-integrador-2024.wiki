@@ -42,6 +42,9 @@ Duración estimada de las dailies: 20-45 minutos
 ### Daily Scrum _1/6/2024_: 
 - Se reúnen Pablo, Lautaro y Cristian para actualizar avances en la sección de dashboard.
 
+---------------------------------------------------
+### Daily Scrum _02/6/2024_: 
+- Se reúne todo el equipo para informar avances en las secciones de la aplicación y probar conexiones entre backend y frontend. 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
