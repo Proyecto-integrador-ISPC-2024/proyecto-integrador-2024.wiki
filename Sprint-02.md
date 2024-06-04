@@ -46,6 +46,10 @@ Duración estimada de las dailies: 20-45 minutos
 ### Daily Scrum _02/6/2024_: 
 - Se reúne todo el equipo para informar avances en las secciones de la aplicación y probar conexiones entre backend y frontend. 
 
+---------------------------------------------------
+### Daily Scrum _03/6/2024_: 
+- Se reúne todo el equipo para informar tareas culminadas, realizar retrospective y cerrar este sprint. 
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 [![Logo del Equipo](https://github.com/Proyecto-Desarrollo-web-ISPC/Proyecto-Integrador-Modulo-FullStack_2023/blob/main/logoequipo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
