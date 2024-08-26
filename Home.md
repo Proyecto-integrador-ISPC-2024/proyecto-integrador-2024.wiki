@@ -20,7 +20,3 @@ https://docs.google.com/spreadsheets/d/1rU1WkatXiH2GkirBUOR5bF6lq_hE17-K/edit#gi
 https://www.canva.com/design/DAGDVJq3uFM/761G-h_2dl-gnXjhEyNMdg/edit?utm_content=DAGDVJq3uFM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
-
-[![Logo del Equipo](https://github.com/Proyecto-Desarrollo-web-ISPC/Proyecto-Integrador-Modulo-FullStack_2023/blob/main/logoequipo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
-
-© 2023 Equipo Nombre. Todos los derechos reservados. | [Política de Privacidad](URL_DE_LA_POLÍTICA_DE_PRIVACIDAD) | [Términos de Uso](URL_DE_LOS_TÉRMINOS_DE_USO)
